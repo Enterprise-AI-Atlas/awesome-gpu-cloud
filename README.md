@@ -69,6 +69,7 @@ Platforms that abstract away infrastructure and scale GPU workloads to zero.
 
 Aggregators and peer-to-peer marketplaces for finding GPU capacity across providers.
 
+- **[CloudGPU](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4)** — GPU rental (per-minute or hourly billing depending on the configuration) and an OpenAI-compatible model API on one balance.
 - **[Vast.ai](https://vast.ai/)** `Community` / `Marketplace` — Peer-to-peer GPU marketplace with 20,000+ GPUs; on-demand, interruptible, and reserved pricing.
   - Pricing: RTX 4090 from ~$0.27/hr, A100 80GB from ~$0.70/hr.
 - **[TensorDock](https://www.tensordock.com/)** `Community` / `Marketplace` — Marketplace of independent hosts offering H100, A100, RTX 4090, and more across 100+ locations.
