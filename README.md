@@ -62,6 +62,7 @@ Platforms that abstract away infrastructure and scale GPU workloads to zero.
 - **[Google Cloud Run GPUs](https://cloud.google.com/run)** `Official` — Serverless container platform with NVIDIA L4 GPU support and request-driven or job-based GPU workloads.
 - **[Cerebrium](https://www.cerebrium.ai/)** `Official` — Serverless GPU platform for AI inference and training with infrastructure-as-code and fast cold starts.
 - **[Beam Cloud](https://www.beam.cloud/)** `Official` — Serverless GPU cloud for training and inference with per-second billing and Python SDK.
+- **[KRX Lab Inference](https://www.krxlab.com/models)** `Official` — Managed inference for open-weight models through a serverless API, with dedicated deployment and private cloud options.
 
 ---
 
