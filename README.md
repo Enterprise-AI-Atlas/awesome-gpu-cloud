@@ -109,6 +109,8 @@ Low-cost options that prioritize price-per-FLOP, often using consumer GPUs.
 - **[DataCrunch / Verda](https://datacrunch.io/)** `Official` — Low-cost GPU instances and clusters in Iceland/Finland.
   - Pricing: H100 from ~$2.29/hr.
 - **[Hyperstack](https://www.hyperstack.cloud/)** `Official` — EU-focused GPU cloud with H100, A100, and L40S instances; 100% renewable energy.
+- **[Hannalytics](https://hannalytic.com/)** `Community` — 100% USA-hosted dedicated NVIDIA H200 NVL (141 GB HBM3e) GPU compute with SSH, JupyterLab, automatic 100 GiB+ HuggingFace model pre-fetch, and a programmatic REST API.
+  - Pricing: NVIDIA H200 NVL (141 GB) from ~$3.37/hr (pay-as-you-go, no contracts).
 
 ---
 
