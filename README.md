@@ -77,6 +77,8 @@ Aggregators and peer-to-peer marketplaces for finding GPU capacity across provid
 - **[Prime Intellect](https://www.primeintellect.ai/)** `Community` — Decentralized compute exchange aggregating 12+ providers for distributed training and inference.
 - **[GPUFindr](https://gpufindr.com/)** `Community` — Live price comparison across CoreWeave, Lambda, RunPod, Vast.ai, and other GPU clouds; free API and MCP server.
 - **[NodeHawk](https://nodehawk.polsia.app/)** `Community` — Price aggregator scanning 50+ clouds to surface the cheapest GPU deals.
+- **[Neocloud Companies](https://neocloudcompanies.com/)** `Community` / `Marketplace` — Open directory of 89 neocloud GPU providers that sets each published H100 hourly list price beside its ClusterMAX rating.
+  - Filters for H100, Blackwell, and AMD hardware, plus bare metal, Slurm, and Kubernetes support.
 
 ---
 
