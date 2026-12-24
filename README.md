@@ -76,6 +76,7 @@ Aggregators and peer-to-peer marketplaces for finding GPU capacity across provid
 - **[Shadeform](https://shadeform.com/)** `Community` / `Marketplace` — GPU cloud marketplace deploying across 30+ clouds with one console, API, and bill.
 - **[Prime Intellect](https://www.primeintellect.ai/)** `Community` — Decentralized compute exchange aggregating 12+ providers for distributed training and inference.
 - **[GPUFindr](https://gpufindr.com/)** `Community` — Live price comparison across CoreWeave, Lambda, RunPod, Vast.ai, and other GPU clouds; free API and MCP server.
+- **[GPUCompare.cloud](https://gpucompare.cloud/)** `Community` — Price comparison for 34 GPUs across 32 clouds, with the cost of LLM tokens, Blender renders, and FLUX images per card.
 - **[NodeHawk](https://nodehawk.polsia.app/)** `Community` — Price aggregator scanning 50+ clouds to surface the cheapest GPU deals.
 
 ---
