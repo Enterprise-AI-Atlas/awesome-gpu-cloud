@@ -104,6 +104,8 @@ Low-cost options that prioritize price-per-FLOP, often using consumer GPUs.
   - Pricing: RTX 4090 from ~$0.16/hr, H100 from ~$0.99/hr.
 - **[JarvisLabs](https://jarvislabs.ai/)** `Community` — Per-minute billing GPU cloud for individual developers and small teams.
   - Pricing: RTX 3090 from ~$0.29/hr, H100 from ~$2.69/hr.
+- **[Enverge](https://enverge.ai/)** `Official` — Self-serve GPU cloud renting NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio M5 Ultra by the minute over SSH; no quota requests, free queue when full.
+  - Pricing: DGX Spark (128 GB) from $0.85/hr, RTX Pro 6000 (96 GB) $1.95/hr, Mac Studio M5 Ultra (256 GB) $2.50/hr.
 - **[Paperspace](https://www.paperspace.com/)** `Official` — Managed GPU notebooks and instances from RTX 4090 to A100/H100.
 - **[TensorDock](https://www.tensordock.com/)** `Community` — Marketplace with consumer and data-center GPUs; full VM control.
 - **[DataCrunch / Verda](https://datacrunch.io/)** `Official` — Low-cost GPU instances and clusters in Iceland/Finland.
