@@ -109,6 +109,8 @@ Low-cost options that prioritize price-per-FLOP, often using consumer GPUs.
 - **[DataCrunch / Verda](https://datacrunch.io/)** `Official` — Low-cost GPU instances and clusters in Iceland/Finland.
   - Pricing: H100 from ~$2.29/hr.
 - **[Hyperstack](https://www.hyperstack.cloud/)** `Official` — EU-focused GPU cloud with H100, A100, and L40S instances; 100% renewable energy.
+- **[DCXV](https://dcxv.com/gpu-server)** `Official` — Bare-metal GPU servers in Prague (Tier III data centre, own network AS204057): Dell R760XA with 4x RTX A4000, 1x Tesla A16 or 4x Arc Pro B70, or Ryzen 9 9950X with 2x RTX 5080.
+  - Pricing: RTX 5080 builds from €900/mo excl. VAT; monthly billing, no long-term contract.
 
 ---
 
