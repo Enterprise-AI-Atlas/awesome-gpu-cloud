@@ -191,3 +191,12 @@ This list is released into the public domain under [CC0-1.0](./LICENSE).
 Enterprise AI Atlas is maintained by [Vibe Coding Agency](https://vibecodingagency.com). We prototype and ship agentic systems, MCP servers, and enterprise AI integrations for teams that need working software fast — without hiring a full AI engineering team.
 
 **Free guide:** [The Non-Technical Founder's Guide to Agentic AI](https://vibecodingagency.com/resources/white-papers/non-technical-founders-guide-agentic-ai.pdf) — what agents and MCP servers are, and how to get a system built.
+
+
+---
+
+## Related book
+
+**[Managing Linux NVIDIA Drivers](https://leanpub.com/managing-linux-nvidia-drivers)** by Andrew White: A 25-chapter field guide to Linux NVIDIA drivers, DKMS/akmods, Secure Boot MOK, Wayland/HDMI debugging, power management, open-source GPU doctor tools, CUDA, and OOM-safe AI inference.
+
+Read the free sample and details on [Leanpub](https://leanpub.com/managing-linux-nvidia-drivers). Launch coupon link ($15, 100 copies): https://leanpub.com/managing-linux-nvidia-drivers/c/NV15
