@@ -77,6 +77,7 @@ Aggregators and peer-to-peer marketplaces for finding GPU capacity across provid
 - **[Prime Intellect](https://www.primeintellect.ai/)** `Community` — Decentralized compute exchange aggregating 12+ providers for distributed training and inference.
 - **[GPUFindr](https://gpufindr.com/)** `Community` — Live price comparison across CoreWeave, Lambda, RunPod, Vast.ai, and other GPU clouds; free API and MCP server.
 - **[NodeHawk](https://nodehawk.polsia.app/)** `Community` — Price aggregator scanning 50+ clouds to surface the cheapest GPU deals.
+- **[compute-price-index](https://github.com/true-compute/compute-price-index)** `Community` — Daily CC-BY-4.0 CSV/JSON dataset tracking 570 GPU cloud routes across H100, A100, RTX 4090, and B200, paired with the [offers.ninja](https://offers.ninja/) web index.
 
 ---
 
